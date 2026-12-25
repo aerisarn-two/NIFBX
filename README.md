@@ -140,6 +140,16 @@ while chasing a specific difference to ground:
 
 ## Installing
 
-Published to GitHub Packages; see NIFSharp's README for the `nuget.config` shape.
-Then `<PackageReference Include="NIFBX" Version="1.0.0" />` with
+For versions on NuGet.org use `dotnet add package NIFBX` once `NIFSharp`,
+`LeanMeshIO` and `Mopper.Native` are available there.
+For GitHub Packages see NIFSharp's README for the `nuget.config` shape.
+Then `<PackageReference Include="NIFBX" Version="1.6.21" />` with
 `GITHUB_USERNAME` and `GITHUB_TOKEN` set.
+
+## Releasing
+
+To publish the tested GitHub package to NuGet.org on tag pushes, register
+a Trusted Publishing policy for `aerisarn-two/NIFBX`, workflow `release.yml`,
+environment `nuget`, allowing new packages and versions of `NIFBX`.
+The default NuGet profile is `aerisarn`. Set the Actions repository variable
+`NUGET_USER` to override it or to enable a fork with its own policy.

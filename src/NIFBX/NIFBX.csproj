@@ -29,16 +29,16 @@
 
   <ItemGroup>
     <!-- The NIF itself: schema, item tree, both stream directions. -->
-    <PackageReference Include="NIFSharp" Version="1.0.4" />
+    <PackageReference Include="NIFSharp" Version="1.0.5" />
 
     <!-- The FBX as its raw node tree. The semantics above it are here, in Fbx/. -->
-    <PackageReference Include="LeanMeshIO" Version="1.0.3" />
+    <PackageReference Include="LeanMeshIO" Version="1.0.4" />
 
     <!--
       Ships mopper.exe beside the build output. MOPP collision code cannot be
       generated any other way: it is Havok's, and mopper is the only encoder.
     -->
-    <PackageReference Include="Mopper.Native" Version="2.1.0" />
+    <PackageReference Include="Mopper.Native" Version="2.1.1" />
   </ItemGroup>
 
   <ItemGroup>
